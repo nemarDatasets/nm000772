@@ -1,0 +1,60 @@
+# A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 100 participants performing two right-hand sensorimotor tasks: hand clenching and finger tapping. Data were collected with the NIRSport2 system (NIRx Medizintechnik GmbH, Germany; wavelengths: λ1 = 760 nm, λ2 = 850 [...]
+
+## Source
+
+- Repository: zenodo (zenodo:22911601)
+- Dataset DOI: https://doi.org/10.5281/zenodo.22911602
+- URL: https://zenodo.org/doi/10.5281/zenodo.22911601
+- Creators (repository metadata): Klinkhammer, Simona; Näher, Tim; Raible, Sophie; Lührs, Michael; Klein, Franziska; Sorger, Bettina
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 196 of 196 selected (snirf files in the release); subjects: 98; total duration: 17.834 h.
+- fNIRS recording files found by the census, by format: {'snirf': 196}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'': 2, 'history': 1}. They stay available from the source repository.
+- The release's derivatives/nirs-preproc (Satori 2.2.4: HbO/HbR, spike removal and TDDR, short-channel regression, 0.01-0.09 Hz filtering, z-transform, epoching) is not converted; it stays available from the source. scans.tsv acquisition times are not copied.
+- Tasks (BIDS task labels): motor.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type: channels.tsv type/units/status of 196 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+
+## Participants
+
+- participants.tsv lists the 98 converted subjects. Columns age, sex, handedness come from the source participants.tsv or the recording file headers (98 subjects).
+- age, sex and handedness are copied from the source participants.tsv. The release does not describe participants' clinical status.
+- Census value, population: possibly clinical (text mentions clinical) (source: metadata text).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 196 of 196 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: measurementList dataType of 26 channels set to 1 (the source BIDS channels.tsv (sub-*/nirs/sub-*_task-motor_channels.tsv) types every channel NIRSCWAMPLITUDE with units V, while the SNIRF measurementList stores dataType 99999 with dataTypeLabel RAW); values unchanged.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 1960 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 196 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): hand_clenching; finger_tapping; 1; 2.
+
+## Known gaps
+
+- no associated paper identified.
+- sub-106 and sub-107 of the release contain identical signal data in both runs; which label is correct cannot be told from the release, so both are left out.
+- the source states a manuscript describing the dataset is under review; no paper DOI yet.
+

@@ -1,0 +1,22 @@
+{
+  "TaskName": "motor",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 26,
+  "NIRSSourceOptodeCount": 5,
+  "NIRSDetectorOptodeCount": 5,
+  "RecordingDuration": 325.19,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "TaskDescription": "Right-hand hand clenching and finger tapping, alternating 10 s task blocks and 20 s rest (+2 s jitter), 5 repetitions per task per run (source README)",
+  "ManufacturersModelName": "NIRSport2",
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "CapManufacturer": "EasyCap",
+  "SourceType": "LED",
+  "DetectorType": "SiPD",
+  "ShortChannelCount": 2,
+  "NIRSPlacementScheme": "10-5",
+  "SoftwareVersions": "Aurora version(s) can be found in individual scan.tsv files",
+  "InstitutionName": "Maastricht University",
+  "InstitutionalDepartmentName": "Department of Cognitive Neuroscience at the Faculty of Psychology and Neuroscience"
+}
