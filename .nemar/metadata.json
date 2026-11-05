@@ -1,0 +1,110 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Simona Klinkhammer": {
+      "orcid": "0000-0001-7008-0323",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Tim Naeher": {},
+    "Sophie Raible": {
+      "orcid": "0000-0002-8836-1120",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Michael Luehrs": {},
+    "Franziska Klein": {
+      "orcid": "0000-0002-9752-5203",
+      "affiliations": [
+        {
+          "name": "OFFIS - Institute for Information Technology"
+        }
+      ]
+    },
+    "Bettina Sorger": {
+      "orcid": "0000-0003-1393-3144",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22911602",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000772",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000772",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.22911601",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "437 MB (197 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from about 100 participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRSport2 system using wavelengths of 760 and 850 nm. This copy was converted to BIDS-NIRS (SNIRF format) and contains 196 recordings from 98 subjects, with event annotations and optode positions.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system (760 and 850 nm) while participants performed right-hand clenching and finger-tapping tasks. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or cropping.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "hand clenching"
+    },
+    {
+      "term": "finger tapping"
+    },
+    {
+      "term": "sensorimotor"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "3a67afd59bac11ca01df0a55dfe6db1f0dc15263978df3295f083e68427beb8d"
+}
