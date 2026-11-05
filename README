@@ -1,4 +1,4 @@
-# A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
+# fNIRS during hand clenching and finger tapping (Klinkhammer et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -58,8 +58,9 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) recordings f
 - sub-106 and sub-107 of the release contain identical signal data in both runs; which label is correct cannot be told from the release, so both are left out.
 - the source states a manuscript describing the dataset is under review; no paper DOI yet.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/zenodo_22911601/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 20 outlier recordings.

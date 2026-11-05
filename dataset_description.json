@@ -1,5 +1,5 @@
 {
-  "Name": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
+  "Name": "fNIRS during hand clenching and finger tapping (Klinkhammer et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
