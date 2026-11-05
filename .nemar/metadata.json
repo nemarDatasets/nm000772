@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during hand clenching and finger tapping (Klinkhammer et al. 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRSport2 system at 760 and 850 nm and are organized in BIDS-NIRS format with SNIRF files, events and optode positions. This is a BIDS conversion of the public Zenodo release.",
+  "methods_description": "Recordings were made with the NIRSport2 system (NIRx Medizintechnik GmbH) using wavelengths of 760 nm and 850 nm while participants performed right-hand hand clenching and finger tapping tasks. Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Simona Klinkhammer": {
       "orcid": "0000-0001-7008-0323",
@@ -43,6 +48,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "hand clenching"
+    },
+    {
+      "term": "finger tapping"
+    },
+    {
+      "term": "sensorimotor"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.22911602",
@@ -65,46 +95,24 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "437 MB (197 files)"
+    "1.42 GB (198 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from about 100 participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRSport2 system using wavelengths of 760 and 850 nm. This copy was converted to BIDS-NIRS (SNIRF format) and contains 196 recordings from 98 subjects, with event annotations and optode positions.",
-  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system (760 and 850 nm) while participants performed right-hand clenching and finger-tapping tasks. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or cropping.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "hand clenching"
-    },
-    {
-      "term": "finger tapping"
-    },
-    {
-      "term": "sensorimotor"
-    },
-    {
-      "term": "motor cortex"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "3a67afd59bac11ca01df0a55dfe6db1f0dc15263978df3295f083e68427beb8d"
+  "source_hash": "273a14cc5c3667a1813776240592cb73f04152b34e973ebf54191c20ece5aada"
 }
