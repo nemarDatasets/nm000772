@@ -58,3 +58,8 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) recordings f
 - sub-106 and sub-107 of the release contain identical signal data in both runs; which label is correct cannot be told from the release, so both are left out.
 - the source states a manuscript describing the dataset is under review; no paper DOI yet.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_22911601/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 20 outlier recordings.

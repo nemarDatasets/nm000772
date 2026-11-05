@@ -1,0 +1,26 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "exclude_regex": "/derivatives/|/sub-10[67]/",
+ "task": "motor",
+ "subjects_expected": 98,
+ "subjects_evidence": "Source BIDS release with 100 subject folders (sub-001..sub-109, 2 runs each; source README: 100 subjects); sub-106 and sub-107 hold identical signal arrays in both runs (different ages in the source participants.tsv) and are left out, leaving 98.",
+ "sidecar_extra": {
+  "TaskDescription": "Right-hand hand clenching and finger tapping, alternating 10 s task blocks and 20 s rest (+2 s jitter), 5 repetitions per task per run (source README)"
+ },
+ "not_converted_note": "The release's derivatives/nirs-preproc (Satori 2.2.4: HbO/HbR, spike removal and TDDR, short-channel regression, 0.01-0.09 Hz filtering, z-transform, epoching) is not converted; it stays available from the source. scans.tsv acquisition times are not copied.",
+ "participants_note": [
+  "age, sex and handedness are copied from the source participants.tsv. The release does not describe participants' clinical status."
+ ],
+ "known_gaps": [
+  "sub-106 and sub-107 of the release contain identical signal data in both runs; which label is correct cannot be told from the release, so both are left out",
+  "the source states a manuscript describing the dataset is under review; no paper DOI yet"
+ ],
+ "data_type_override": {
+  "from_label": "RAW",
+  "dataType": 1,
+  "dataTypeLabel": "",
+  "evidence": "the source BIDS channels.tsv (sub-*/nirs/sub-*_task-motor_channels.tsv) types every channel NIRSCWAMPLITUDE with units V, while the SNIRF measurementList stores dataType 99999 with dataTypeLabel RAW"
+ }
+}

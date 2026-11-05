@@ -1,0 +1,12 @@
+VERIFY: RESOLVED
+Verifier: lane 7 code A, 2026-11-05T07:11Z. STATE gated_ok (fb-l7a-a3-0707), snapshot 3f86195444 (commit 3f86195). Tree R6/work/zenodo_22911601/bids; convert.py _source_sibling falls back to the run-less inherited sub-NNN_task-motor_channels.tsv; bids_writer.merge_source_channels matches on (source, detector, wavelength) (S1-D1_760 = S1_D1 760), ignores source rows without source/detector, needs exactly one source row per SNIRF channel; config data_type_override RAW -> dataType 1 (evidence: source channels.tsv NIRSCWAMPLITUDE/V).
+P1-1 RESOLVED unchanged (196 runs, 98 subjects).
+P1-2 RESOLVED sub-01_task-motor_run-1_channels.tsv: 26 channels type NIRSCWAMPLITUDE, units V, short_channel and component columns from the source (channels_from_source 26 for 196/196 runs); nirs.json NIRSChannelCount 26, ShortChannelCount 2 (from the short_channel column), no ShortChannelCountNote, no MiscChannelCount; SNIRF measurementList dataType 1 (README reader note states the change and its evidence; values unchanged). The source channels.tsv also lists 6 non-optical rows (source/detector n/a) that are not in the SNIRF.
+P1-3 RESOLVED unchanged (sub-106/107 left out).
+
+--- previous ---
+VERIFY: UNRESOLVED
+P1-1 RESOLVED config exclude_regex `/derivatives/|/sub-10[67]/`; every subject has only run-1/run-2 (196 *_nirs.snirf / 98 subjects); sub-01 run-1 events.tsv has source labels hand_clenching/finger_tapping; no nirs.json mentions preproc
+P1-2 UNRESOLVED sub-01_task-motor_run-1_channels.tsv: all 26 channels type MISC, units n/a, no short_channel column; all 196 *_nirs.json have "NIRSChannelCount": 0, "MiscChannelCount": 26. Snapshot f39c2bb7ec bids_writer.py:91-112 merge_source_channels still needs an exact name-set match (no `S1-D1_760` <-> `S1_D1 760` normalisation), and convert.py:287 _source_sibling still looks only for per-run siblings. Fix (converter, NEEDS_CODE from review): in convert.py _source_sibling fall back to the inherited run-less `sub-NNN_task-<task>_channels.tsv` (BIDS inheritance), and in merge_source_channels normalise names (e.g. re.sub(r'[-_ ]', '_', name)) before matching; then rerun so type=NIRSCWAMPLITUDE, units=V, short_channel are taken from the source and NIRSChannelCount=26.
+P1-3 RESOLVED sub-106/sub-107 absent from bids/ (98 sub-* dirs, subjects_expected 98); README line 59 states both left out for identical data; no contradictory "converted once"/"kept once" text found in README
+Gate: last STATE gated_ok (2026-11-05T02:40:13Z) - gate passes despite P1-2

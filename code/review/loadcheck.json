@@ -1,0 +1,5311 @@
+{
+ "id": "zenodo_22911601",
+ "n_files": 196,
+ "checked": 196,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3213,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01908175
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3309,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0203285
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3353,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34603594
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3294,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36893378000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3383,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.092603505
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3296,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09501492
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3318,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017615555
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3248,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017938654999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 4030,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20655625
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3317,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19047942
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3310,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05605298
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3423,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.057073280000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3323,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14233175999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3305,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12892648
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3543,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.089800035
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3277,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09047272
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3337,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03879315
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3292,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.040418005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-100/nirs/sub-100_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3251,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08197858499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-100/nirs/sub-100_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3308,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07879998499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-101/nirs/sub-101_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3382,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005874259999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-101/nirs/sub-101_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3394,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.006521035
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-102/nirs/sub-102_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3250,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020020485
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-102/nirs/sub-102_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3270,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021114095
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-103/nirs/sub-103_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3301,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04707412999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-103/nirs/sub-103_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3346,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04562064
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-105/nirs/sub-105_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 5003,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00785372
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-105/nirs/sub-105_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3471,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.006899105000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-108/nirs/sub-108_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3253,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017896525
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-108/nirs/sub-108_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3292,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01857735
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-109/nirs/sub-109_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3345,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09698783
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-109/nirs/sub-109_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3474,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.102920405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3349,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13291351
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3435,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14651268
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3325,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10351880000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3305,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.106652105
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3373,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01553198
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3316,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.015857425
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3437,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05004646
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3379,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.050306250000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3210,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.172522065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3298,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18143620500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3229,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.165981895
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3396,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.161176445
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3372,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05181048
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3339,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05641207000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3256,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19167408000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3291,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0603055
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3312,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.095894195
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3292,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.094189075
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3288,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033094135
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3367,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.032145885
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3366,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09017947500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3314,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.087549845
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3325,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.094627095
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3301,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.102475435
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3399,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00706386
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3487,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0069834400000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3398,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.106731785
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3312,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10765525
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3342,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.039905015
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3235,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.048726375
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3216,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02134463
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3286,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02338307
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3259,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.066438045
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3324,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06786067000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3389,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009386954999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3293,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009364415000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3298,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12600971
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3302,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.126133775
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/nirs/sub-31_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3283,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.035903174999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/nirs/sub-31_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3187,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.035996404999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/nirs/sub-32_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3276,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.057312100000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/nirs/sub-32_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3351,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.064465945
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3287,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00272457
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3325,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00355725
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3232,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09042772
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3258,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08949354999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3362,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0018379099999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3258,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00195346
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3205,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.234400735
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3367,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.238111945
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3315,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05492842
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3248,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05397488
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3315,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01545243
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3238,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.016959855000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3328,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19688638
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3236,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21209417
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-40/nirs/sub-40_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3287,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.056330625
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-40/nirs/sub-40_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3367,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.055703235000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3440,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009460940000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3336,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0099717
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/nirs/sub-42_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3346,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.217763925
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/nirs/sub-42_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3307,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22425705499999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/nirs/sub-43_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3402,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00014963999999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/nirs/sub-43_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3323,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00015521000000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/nirs/sub-44_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3315,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00213672
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/nirs/sub-44_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3357,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00234865
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-45/nirs/sub-45_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3306,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010039065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-45/nirs/sub-45_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3300,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010664725
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/nirs/sub-46_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3382,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0006610750000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/nirs/sub-46_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3346,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0007151799999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/nirs/sub-48_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3462,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009887855000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/nirs/sub-48_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3430,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01017916
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/nirs/sub-49_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3312,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02200572
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/nirs/sub-49_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3375,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02474211
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/nirs/sub-50_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3351,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01341691
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/nirs/sub-50_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3302,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01425329
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-51/nirs/sub-51_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3373,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.003264665
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-51/nirs/sub-51_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3366,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.003177755
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-52/nirs/sub-52_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3328,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.052951504999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-52/nirs/sub-52_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3312,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.054148125000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-53/nirs/sub-53_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3306,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.052395769999999994
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-53/nirs/sub-53_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3360,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.058206725
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-55/nirs/sub-55_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3338,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00166649
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-55/nirs/sub-55_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3259,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0016828799999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-56/nirs/sub-56_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3190,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04622173
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-56/nirs/sub-56_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3376,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04804198999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-57/nirs/sub-57_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3393,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.153713505
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-57/nirs/sub-57_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3234,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14967818500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-58/nirs/sub-58_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3382,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05341737
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-58/nirs/sub-58_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3323,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.053916405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/nirs/sub-59_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3253,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07859357
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/nirs/sub-59_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3248,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.080238645
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-60/nirs/sub-60_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3290,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.054435739999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-60/nirs/sub-60_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3223,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05879526
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/nirs/sub-61_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3276,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.234320335
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/nirs/sub-61_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3372,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23576899
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-63/nirs/sub-63_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3373,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009520605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-63/nirs/sub-63_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3280,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009433964999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/nirs/sub-64_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3219,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.196817725
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/nirs/sub-64_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3213,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19730589
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-65/nirs/sub-65_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3363,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03493936
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-65/nirs/sub-65_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3451,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.035679934999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/nirs/sub-66_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3283,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021140930000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/nirs/sub-66_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3364,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021332765
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/nirs/sub-67_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3246,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08280752499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/nirs/sub-67_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3369,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0810813
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-68/nirs/sub-68_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3330,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.041556135
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-68/nirs/sub-68_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3253,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04508374
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-69/nirs/sub-69_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3236,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04241169
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-69/nirs/sub-69_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3357,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04568536
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/nirs/sub-70_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3228,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.007882995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/nirs/sub-70_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3293,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008693615
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/nirs/sub-71_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3374,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.145375925
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/nirs/sub-71_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3339,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14140952499999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-72/nirs/sub-72_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3252,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005541620000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-72/nirs/sub-72_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3197,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005980405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-74/nirs/sub-74_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3424,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021221894999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-74/nirs/sub-74_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3442,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018952955
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-75/nirs/sub-75_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3411,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.115794585
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-75/nirs/sub-75_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3353,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11873378500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-76/nirs/sub-76_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3323,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.048537605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-76/nirs/sub-76_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3264,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.053541165
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-77/nirs/sub-77_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3353,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.132194225
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-77/nirs/sub-77_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3325,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11320425
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-78/nirs/sub-78_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3368,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14404565
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-78/nirs/sub-78_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3403,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.135587405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-80/nirs/sub-80_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3251,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0013122099999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-80/nirs/sub-80_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3286,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001329555
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-81/nirs/sub-81_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3372,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19843474
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-81/nirs/sub-81_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3379,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.204654955
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-82/nirs/sub-82_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3301,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.074118955
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-82/nirs/sub-82_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3323,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07564992000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-83/nirs/sub-83_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3309,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.161815425
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-83/nirs/sub-83_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3363,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15535058499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-84/nirs/sub-84_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3399,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.042264905
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-84/nirs/sub-84_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3336,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.041723155
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-85/nirs/sub-85_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3304,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03487021
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-85/nirs/sub-85_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3352,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.035116635
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3283,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.027751455
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3275,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02787688
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-87/nirs/sub-87_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3230,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00540325
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-87/nirs/sub-87_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3324,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005420065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-88/nirs/sub-88_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3323,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14175864
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-88/nirs/sub-88_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3371,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.147384755
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-90/nirs/sub-90_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3202,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17823649000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-90/nirs/sub-90_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3267,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.225110385
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3236,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.180383915
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3256,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17827808
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-92/nirs/sub-92_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3262,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08693408
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-92/nirs/sub-92_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3409,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09035709
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-93/nirs/sub-93_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3316,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.064168065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-93/nirs/sub-93_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3248,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06377548999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-94/nirs/sub-94_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3262,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.007231110000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-94/nirs/sub-94_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3332,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.007989475
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-95/nirs/sub-95_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3303,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.016386565
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-95/nirs/sub-95_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3388,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01703065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-96/nirs/sub-96_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3294,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09065946
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-96/nirs/sub-96_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3299,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.089099075
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-97/nirs/sub-97_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3318,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.114598005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-97/nirs/sub-97_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.17252604166667,
+   "n_times": 3355,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11522691
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-98/nirs/sub-98_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3338,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06813422999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-98/nirs/sub-98_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: left"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3316,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07072753
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-99/nirs/sub-99_task-motor_run-1_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666668,
+   "n_times": 3287,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.089032945
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-99/nirs/sub-99_task-motor_run-2_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nhandedness: right"
+   ],
+   "n_ch": 26,
+   "types": {
+    "fnirs_cw_amplitude": 26
+   },
+   "n_fnirs": 26,
+   "sfreq": 10.172526041666666,
+   "n_times": 3301,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08534799000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 5096
+ },
+ "sfreqs": [
+  10.172526041666666,
+  10.172526041666668,
+  10.17252604166667
+ ],
+ "annotations_total": 1960,
+ "verdict": "LOAD_OK",
+ "seconds": 37.3
+}

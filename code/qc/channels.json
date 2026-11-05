@@ -1,0 +1,257 @@
+{
+ "id": "zenodo_22911601",
+ "qc_version": "qc-1",
+ "n_recordings": 196,
+ "n_read": 196,
+ "channels_per_recording": {
+  "26": 196
+ },
+ "n_subjects": 98,
+ "recordings_per_subject": {
+  "2": 98
+ },
+ "channels_per_subject_max": {
+  "26": 98
+ },
+ "sources_used": {
+  "5": 196
+ },
+ "detectors_used": {
+  "5": 196
+ },
+ "sd_pairs": {
+  "13": 196
+ },
+ "wavelengths": {
+  "760,850": 196
+ },
+ "channel_types_total": {
+  "raw": 5096
+ },
+ "channel_type_sets": {
+  "raw:26": 196
+ },
+ "short_pairs": {
+  "2": 196
+ },
+ "short_how": {
+  "channels.tsv short_channel": 196
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-33/nirs/sub-33_task-motor_run-1_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-8.58)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-motor_run-2_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-7.19)"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-motor_run-1_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "low SCI (z=-4.81)"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-motor_run-2_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "low SCI (z=-6.49)"
+   ]
+  },
+  {
+   "file": "sub-43/nirs/sub-43_task-motor_run-1_nirs.snirf",
+   "subject": "43",
+   "why": [
+    "low SCI (z=-18.02)",
+    "signal SD outlier (z=-4.19)"
+   ]
+  },
+  {
+   "file": "sub-43/nirs/sub-43_task-motor_run-2_nirs.snirf",
+   "subject": "43",
+   "why": [
+    "low SCI (z=-16.77)",
+    "signal SD outlier (z=-4.1)"
+   ]
+  },
+  {
+   "file": "sub-44/nirs/sub-44_task-motor_run-1_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "low SCI (z=-9.29)"
+   ]
+  },
+  {
+   "file": "sub-44/nirs/sub-44_task-motor_run-2_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "low SCI (z=-8.43)"
+   ]
+  },
+  {
+   "file": "sub-46/nirs/sub-46_task-motor_run-1_nirs.snirf",
+   "subject": "46",
+   "why": [
+    "low SCI (z=-10.82)",
+    "signal SD outlier (z=-3.65)"
+   ]
+  },
+  {
+   "file": "sub-46/nirs/sub-46_task-motor_run-2_nirs.snirf",
+   "subject": "46",
+   "why": [
+    "low SCI (z=-12.42)",
+    "signal SD outlier (z=-3.76)"
+   ]
+  },
+  {
+   "file": "sub-51/nirs/sub-51_task-motor_run-1_nirs.snirf",
+   "subject": "51",
+   "why": [
+    "low SCI (z=-12.56)"
+   ]
+  },
+  {
+   "file": "sub-51/nirs/sub-51_task-motor_run-2_nirs.snirf",
+   "subject": "51",
+   "why": [
+    "low SCI (z=-7.24)"
+   ]
+  },
+  {
+   "file": "sub-55/nirs/sub-55_task-motor_run-1_nirs.snirf",
+   "subject": "55",
+   "why": [
+    "low SCI (z=-5.2)"
+   ]
+  },
+  {
+   "file": "sub-55/nirs/sub-55_task-motor_run-2_nirs.snirf",
+   "subject": "55",
+   "why": [
+    "low SCI (z=-4.2)"
+   ]
+  },
+  {
+   "file": "sub-72/nirs/sub-72_task-motor_run-1_nirs.snirf",
+   "subject": "72",
+   "why": [
+    "low SCI (z=-5.06)"
+   ]
+  },
+  {
+   "file": "sub-80/nirs/sub-80_task-motor_run-1_nirs.snirf",
+   "subject": "80",
+   "why": [
+    "low SCI (z=-6.76)"
+   ]
+  },
+  {
+   "file": "sub-80/nirs/sub-80_task-motor_run-2_nirs.snirf",
+   "subject": "80",
+   "why": [
+    "low SCI (z=-8.48)"
+   ]
+  },
+  {
+   "file": "sub-87/nirs/sub-87_task-motor_run-1_nirs.snirf",
+   "subject": "87",
+   "why": [
+    "low SCI (z=-3.64)"
+   ]
+  },
+  {
+   "file": "sub-94/nirs/sub-94_task-motor_run-1_nirs.snirf",
+   "subject": "94",
+   "why": [
+    "low SCI (z=-7.84)"
+   ]
+  },
+  {
+   "file": "sub-94/nirs/sub-94_task-motor_run-2_nirs.snirf",
+   "subject": "94",
+   "why": [
+    "low SCI (z=-9.98)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 20,
+ "outlier_subjects": [
+  {
+   "subject": "33",
+   "z_sci": -7.86,
+   "z_cardiac": -0.16
+  },
+  {
+   "subject": "35",
+   "z_sci": -5.63,
+   "z_cardiac": -0.04
+  },
+  {
+   "subject": "43",
+   "z_sci": -17.37,
+   "z_cardiac": 0.35
+  },
+  {
+   "subject": "44",
+   "z_sci": -8.83,
+   "z_cardiac": 0.27
+  },
+  {
+   "subject": "46",
+   "z_sci": -11.59,
+   "z_cardiac": 0.24
+  },
+  {
+   "subject": "51",
+   "z_sci": -9.88,
+   "z_cardiac": -1.31
+  },
+  {
+   "subject": "55",
+   "z_sci": -4.68,
+   "z_cardiac": -0.72
+  },
+  {
+   "subject": "72",
+   "z_sci": -4.09,
+   "z_cardiac": -0.64
+  },
+  {
+   "subject": "80",
+   "z_sci": -7.6,
+   "z_cardiac": 0.01
+  },
+  {
+   "subject": "94",
+   "z_sci": -8.89,
+   "z_cardiac": -1.68
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 5096,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.985959,
+  "cardiac_frac_median_of_recordings": 0.164358,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
