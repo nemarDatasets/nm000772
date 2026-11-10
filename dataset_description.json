@@ -29,5 +29,8 @@
       "URL": "https://zenodo.org/doi/10.5281/zenodo.22911601"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Funding": [
+    "The Netherlands Organization for Scientific Research (NWO), VI.Vidi.191.210"
+  ]
 }
