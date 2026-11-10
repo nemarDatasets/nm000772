@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during hand clenching and finger tapping (Klinkhammer et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRSport2 system at 760 and 850 nm and are organized in BIDS-NIRS format with SNIRF files, events and optode positions. This is a BIDS conversion of the public Zenodo release.",
-  "methods_description": "Recordings were made with the NIRSport2 system (NIRx Medizintechnik GmbH) using wavelengths of 760 nm and 850 nm while participants performed right-hand hand clenching and finger tapping tasks. Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from roughly 100 participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRSport2 system (760 and 850 nm) over left sensorimotor cortex and are provided in BIDS-NIRS format with SNIRF files and event annotations. This copy comprises 98 subjects and 196 recordings (about 17.8 hours).",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system at wavelengths of 760 nm and 850 nm, including short-separation channels, over left sensorimotor cortex while participants performed right-hand clenching and finger tapping. Recordings were converted to SNIRF/BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,13 +64,13 @@
       "term": "finger tapping"
     },
     {
-      "term": "sensorimotor"
+      "term": "sensorimotor cortex"
     },
     {
-      "term": "motor cortex"
+      "term": "motor task"
     },
     {
-      "term": "BIDS"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -114,5 +114,11 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "273a14cc5c3667a1813776240592cb73f04152b34e973ebf54191c20ece5aada"
+  "funding_references": [
+    {
+      "funder_name": "The Netherlands Organization for Scientific Research (NWO)",
+      "award_number": "VI.Vidi.191.210"
+    }
+  ],
+  "source_hash": "95372ac9f2053ffd69ed5ab6670db925d1ca3889b202c29559a09f2bd822a848"
 }
