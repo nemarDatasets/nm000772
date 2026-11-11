@@ -1,0 +1,11 @@
+name	type	index	x	y	z	nearest_1005	nearest_1005_mm	provenance_tier
+S1	source	1	-55.92	-48.23	81.02	CP3h	5.1	T1
+S2	source	2	-79.96	-12.63	44.86	C5h	5.6	T1
+S3	source	3	-20.87	-8.86	97.85	C1h	2.7	T1
+S4	source	4	-50.96	25.98	66.86	FC3h	3.6	T1
+S5	source	5	-19.24	39.82	79.27	FFC1h	5.6	T1
+D1	detector	1	-20.52	-48.34	100.03	CP1h	4.2	T1
+D2	detector	2	-18.81	28.81	85.11	FC1h	2.9	T1
+D3	detector	3	-56.64	-10.43	78.11	C3h	5.1	T1
+D4	detector	4	-72.49	21.55	36.69	FC5h	4.9	T1
+D5	detector	5	-78.44	-47.70	47.62	CP5h	5.4	T1

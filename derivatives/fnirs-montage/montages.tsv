@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	n_sources	n_detectors	n_channels	n_pairs	n_short_channels	sd_median_mm	fit_rms_mm	channels_table	representative_recording	state
+m0660827ba51ab8d6	T1	no	MNI152NLin2009aSym coordinates used as reported (identity; no MNI152->MNI305 or Talairach->MNI correction)	196	17.8337	5	5	26	13	2	38.52	n/a	montages/m0660827ba51ab8d6_channels.tsv	sub-105/nirs/sub-105_task-motor_run-1_nirs.snirf	ok
