@@ -69,7 +69,7 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) recordings f
 
 - Repository record: Klinkhammer, Simona (first author) (2026). A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping. https://doi.org/10.5281/zenodo.22911602
 - Association with this dataset: no-paper (data statement: Zenodo record 'A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping' / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo. [...]; N: not stated in the record text / deposit 98 sub-* folders; authors: Klinkhammer S et al. / deposit same six authors).
-- Checked against this deposit at commit a120997f097d (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit a120997f097d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.5281_zenodo.22911602.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (4): device.make (NIRx); device.model (NIRSport2); device.wavelengths_nm (760, 850); device.short_separation (yes).
 - Filled in from the repository record (0): no BIDS metadata field.

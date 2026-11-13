@@ -2,7 +2,7 @@
 
 - Repository record: Klinkhammer, Simona (first author) (2026). A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping. https://doi.org/10.5281/zenodo.22911602
 - Association: no-paper (data statement: Zenodo record 'A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping' / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo. [...]; N: not stated in the record text / deposit 98 sub-* folders; authors: Klinkhammer S et al. / deposit same six authors).
-- Match made by the facts lane against commit a120997f097de29a3da421c1ccfabe455bd83020; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit a120997f097d of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
