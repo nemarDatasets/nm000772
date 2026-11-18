@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during right-hand clenching and finger tapping in adults (Klinkhammer et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 adult participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping, with motion present during acquisition. Data were acquired with a NIRSport2 system at 760 and 850 nm over the left sensorimotor cortex, including short-separation channels. This copy is converted to BIDS-NIRS (SNIRF) and includes 196 recordings from 98 subjects.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 system (wavelengths 760 and 850 nm) with short-separation channels, over the left sensorimotor cortex while participants performed right-hand clenching and finger tapping. The data were converted to BIDS-NIRS (SNIRF) with no filtering, resampling or rescaling of the signals.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 98 adult participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping, with motion present during acquisition. Data were acquired with a NIRSport2 system (760 and 850 nm) over the left sensorimotor cortex and are provided in BIDS-NIRS (SNIRF) format with events, channels and optode positions. This is a NEMAR copy of the public Zenodo release.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system using wavelengths of 760 nm and 850 nm, including short-separation channels, while participants performed right-hand clenching and finger tapping tasks. Recordings were stored as SNIRF files and converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,9 +53,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "motor task"
     },
     {
       "term": "hand clenching"
@@ -68,9 +69,6 @@
     },
     {
       "term": "motion artifacts"
-    },
-    {
-      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -120,5 +118,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "193a6615dd1cb2e118385289865b0dd203bd4b5db4ec1233cca636b57be7b2e8"
+  "source_hash": "66778d347d7424019eed65ddf607d5d95ad9a045b07f9b41d19f1f0843a12747"
 }
