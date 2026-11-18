@@ -32,5 +32,6 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "Funding": [
     "The Netherlands Organization for Scientific Research (NWO), VI.Vidi.191.210"
-  ]
+  ],
+  "Version": "1.0.10"
 }
