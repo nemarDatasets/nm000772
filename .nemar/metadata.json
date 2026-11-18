@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during right-hand clenching and finger tapping in adults (Klinkhammer et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 adult participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping, with motion present during acquisition. Data were acquired with a NIRSport2 system (760 and 850 nm) including short-separation channels, covering the left sensorimotor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
-  "methods_description": "Recordings were made with a NIRx NIRSport2 system at wavelengths of 760 nm and 850 nm, with short-separation channels, over the left sensorimotor cortex. Participants performed right-hand clenching and finger tapping tasks. Data were converted to BIDS-NIRS with SNIRF files copied without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 adult participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping, with motion present during acquisition. Data were acquired with a NIRSport2 system (760 and 850 nm) including short-separation channels, targeting the left sensorimotor cortex. The release is a BIDS-NIRS (SNIRF) copy of the original Zenodo deposit.",
+  "methods_description": "Recordings were collected with a NIRx NIRSport2 system at wavelengths of 760 nm and 850 nm using a montage with standard and short-separation channels over the left sensorimotor cortex. Participants performed right-hand clenching and finger tapping tasks, and events were stored per run in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "hand clenching"
@@ -62,15 +64,13 @@
       "term": "finger tapping"
     },
     {
-      "term": "sensorimotor cortex"
+      "term": "motor cortex"
     },
     {
       "term": "motion artifacts"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -120,5 +120,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "59e6880f1eb95d254e6be6ebb63b579cfa99513a3fb60b76c817c3b99cb645f4"
+  "source_hash": "7d6c66b486936768211ba8a55a7d9a59f591b367d9cc0692f83fb294f1ac1060"
 }
