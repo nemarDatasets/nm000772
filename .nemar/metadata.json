@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS with motion during right-hand clenching and finger tapping in adults (Klinkhammer et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 adult participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping, with motion present during acquisition. Data were acquired with a NIRSport2 system (760 and 850 nm) including short-separation channels, targeting the left sensorimotor cortex. The release is a BIDS-NIRS (SNIRF) copy of the original Zenodo deposit.",
-  "methods_description": "Recordings were collected with a NIRx NIRSport2 system at wavelengths of 760 nm and 850 nm using a montage with standard and short-separation channels over the left sensorimotor cortex. Participants performed right-hand clenching and finger tapping tasks, and events were stored per run in events.tsv.",
+  "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from about 100 adult participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRSport2 system at 760 and 850 nm, with short-separation channels, over the left sensorimotor cortex. This copy is converted to BIDS-NIRS in SNIRF format and includes event files for each run.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system (wavelengths 760 and 850 nm) with short-separation channels over the left sensorimotor cortex while participants performed right-hand clenching and finger tapping. Recordings were converted to BIDS-NIRS (SNIRF) without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,13 +64,13 @@
       "term": "finger tapping"
     },
     {
-      "term": "motor cortex"
+      "term": "sensorimotor cortex"
     },
     {
-      "term": "motion artifacts"
+      "term": "motor task"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -118,7 +118,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "7d6c66b486936768211ba8a55a7d9a59f591b367d9cc0692f83fb294f1ac1060"
+  "source_hash": "29e0577a4d2de15890ad0668fd10d7e2882e525165971f75fda64fb26fcafdd6"
 }
