@@ -5,15 +5,17 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Simona Klinkhammer",
-    "Tim Naeher",
+    "Tim Näher",
     "Sophie Raible",
-    "Michael Luehrs",
+    "Michael Lührs",
     "Franziska Klein",
     "Bettina Sorger"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.22911602",
-    "https://zenodo.org/doi/10.5281/zenodo.22911601"
+    "https://zenodo.org/doi/10.5281/zenodo.22911601",
+    "https://doi.org/10.1117/1.NPh.13.S3.S32607",
+    "https://zenodo.org/records/22911602"
   ],
   "GeneratedBy": [
     {
@@ -29,9 +31,12 @@
       "URL": "https://zenodo.org/doi/10.5281/zenodo.22911601"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "HowToAcknowledge": "Please cite Klinkhammer et al. (2026), Neurophotonics 13(S3):S32607 (https://doi.org/10.1117/1.NPh.13.S3.S32607) and the Zenodo release (https://zenodo.org/records/22911602).",
   "Funding": [
     "The Netherlands Organization for Scientific Research (NWO), VI.Vidi.191.210"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12",
+  "EthicsApprovals": [
+    "The experimental procedure conformed to the Declaration of Helsinki and was approved by the Ethics Review Committee Psychology and Neuroscience of Maastricht University. All 100 participants in the public release consented to global sharing and secondary reuse of their data (Klinkhammer et al., Neurophotonics 2026, 13(S3):S32607, doi:10.1117/1.NPh.13.S3.S32607; explicitly citing https://zenodo.org/records/22911602 under CC BY 4.0)."
+  ]
 }
