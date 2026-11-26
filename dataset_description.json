@@ -35,7 +35,7 @@
   "Funding": [
     "The Netherlands Organization for Scientific Research (NWO), VI.Vidi.191.210"
   ],
-  "Version": "1.0.12",
+  "Version": "1.0.13",
   "EthicsApprovals": [
     "The experimental procedure conformed to the Declaration of Helsinki and was approved by the Ethics Review Committee Psychology and Neuroscience of Maastricht University. All 100 participants in the public release consented to global sharing and secondary reuse of their data (Klinkhammer et al., Neurophotonics 2026, 13(S3):S32607, doi:10.1117/1.NPh.13.S3.S32607; explicitly citing https://zenodo.org/records/22911602 under CC BY 4.0)."
   ]

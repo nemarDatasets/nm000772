@@ -1,3 +1,6 @@
+1.0.13 2026-11-26
+  - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`; no data changed.
+
 1.0.12 2026-11-25
   - Added verified verbatim EthicsApprovals from the published data paper (Klinkhammer et al., Neurophotonics 13(S3):S32607, 2026-11-24, doi:10.1117/1.NPh.13.S3.S32607; Ethics Review Committee Psychology and Neuroscience of Maastricht University; N=100 consented to global sharing).
   - Updated Authors, ReferencesAndLinks, and HowToAcknowledge with published Neurophotonics DOI.
