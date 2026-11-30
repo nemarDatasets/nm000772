@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 98 adult participants (converted from a public release of 100 participants) performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 system (760 and 850 nm) including short-separation channels, and are provided in BIDS-NIRS format (SNIRF). The dataset is intended for benchmarking advanced classification methods for sensorimotor fNIRS data.",
-  "methods_description": "Recordings were acquired with a NIRSport2 system (NIRx Medizintechnik GmbH) using wavelengths of 760 nm and 850 nm and short-separation channels, over the left sensorimotor cortex during right-hand clenching and finger tapping. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 98 adult participants in this copy (100 in the original public release) performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 system (760 and 850 nm) including short-separation channels, targeting the left sensorimotor cortex. This copy is converted to BIDS-NIRS (SNIRF) and is intended for benchmarking advanced classification methods. Note: the deposited data contain 13 channels, whereas the repository record states 12; the data were kept as released.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave fNIRS system (wavelengths 760 nm and 850 nm) with an 8x8 optode montage including a short-separation channel, over the left sensorimotor cortex. Participants performed right-hand clenching and finger tapping tasks. Source files were converted to BIDS-NIRS with SNIRF signals left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,19 +85,10 @@
       "term": "sensorimotor cortex"
     },
     {
-      "term": "motor task"
-    },
-    {
       "term": "classification benchmarking"
     },
     {
-      "term": "short-separation channels"
-    },
-    {
-      "term": "SNIRF"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -153,5 +144,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "5ff5efe5e12fb442f53210c2ac9f2abd7f20c456222a1994aa8084beacd4294f"
+  "source_hash": "83f4d1b453fa8a848a8ac866d172f2c2461fed03381f3eafc54845b56a704884"
 }
