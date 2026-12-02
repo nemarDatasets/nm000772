@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 98 adult participants in this copy (100 in the original public release) performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 system (760 and 850 nm) including short-separation channels, targeting the left sensorimotor cortex. This copy is converted to BIDS-NIRS (SNIRF) and is intended for benchmarking advanced classification methods. Note: the deposited data contain 13 channels, whereas the repository record states 12; the data were kept as released.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave fNIRS system (wavelengths 760 nm and 850 nm) with an 8x8 optode montage including a short-separation channel, over the left sensorimotor cortex. Participants performed right-hand clenching and finger tapping tasks. Source files were converted to BIDS-NIRS with SNIRF signals left unchanged.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 98 participants performing two right-hand sensorimotor tasks, hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 system (wavelengths 760 and 850 nm) over the left sensorimotor cortex, including short-separation channels, and are provided in BIDS-NIRS format (SNIRF). The dataset is intended for benchmarking classification methods on sensorimotor fNIRS data. The associated data paper is Klinkhammer et al. (2026), Neurophotonics 13(S3):S32607.",
+  "methods_description": "Recordings were collected with a NIRx NIRSport2 system (760 and 850 nm, about 10.17 Hz sampling) over the left sensorimotor cortex, including short-separation channels. Participants performed right-hand hand-clenching and finger-tapping tasks. The original SNIRF files were copied unchanged into BIDS-NIRS, with only metadata tags rewritten for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,7 +73,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor cortex"
     },
     {
       "term": "hand clenching"
@@ -82,10 +87,7 @@
       "term": "finger tapping"
     },
     {
-      "term": "sensorimotor cortex"
-    },
-    {
-      "term": "classification benchmarking"
+      "term": "sensorimotor"
     },
     {
       "term": "BIDS"
@@ -135,7 +137,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -144,5 +145,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "83f4d1b453fa8a848a8ac866d172f2c2461fed03381f3eafc54845b56a704884"
+  "source_hash": "392050dd9edcecdd209c89ed2384aadb98c4b41110b2c458e5f8a6dedc0f01db"
 }
