@@ -1,10 +1,15 @@
-# fNIRS with motion during right-hand clenching and finger tapping in adults (Klinkhammer et al. 2026)
+# A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 100 participants performing two right-hand sensorimotor tasks: hand clenching and finger tapping. Data were collected with the NIRSport2 system (NIRx Medizintechnik GmbH, Germany; wavelengths: λ1 = 760 nm, λ2 = 850 [...]
+
+
+## Citation and contact
+
+Simona Klinkhammer, Tim Näher, Sophie Raible, Michael Lührs, Franziska Klein, Bettina Sorger. "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping". https://zenodo.org/doi/10.5281/zenodo.22911601. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -14,6 +19,17 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) recordings f
 - Creators (repository metadata): Klinkhammer, Simona; Näher, Tim; Raible, Sophie; Lührs, Michael; Klein, Franziska; Sorger, Bettina
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The experimental procedure conformed to the Declaration of Helsinki and was approved by the Ethics Review Committee Psychology and Neuroscience of Maastricht University. All 100 participants in the public release consented to global sharing and secondary reuse of their data (Klinkhammer et al., Neurophotonics 2026, 13(S3):S32607, doi:10.1117/1.NPh.13.S3.S32607; explicitly citing https://zenodo.org/records/22911602 under CC BY 4.0)..
+
+
+## At a glance
+
+- 98 participant(s); 196 SNIRF recording(s); task(s): motor; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
