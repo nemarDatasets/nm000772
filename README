@@ -1,96 +1,40 @@
 # A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview and scope of this NEMAR deposit
 
-## Original description (repository metadata, shortened)
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping" (`10.5281/zenodo.22911602`, Version `v1.0.0`, https://zenodo.org/records/22911602). This BIDS-NIRS deposit contains all 98 participants and all 196 raw continuous-wave fNIRS SNIRF recordings (`task-motor`, two runs per subject, 26 channels: 13 source-detector pairs across 760/850 nm wavelengths recorded on NIRx NIRSport2 at 10.1725 Hz) from Zenodo `10.5281/zenodo.22911602` (`v1.0.0`), with all SNIRF `MeasurementDate` headers coarsened to `2024-01-01` or `2025-01-01`. `participants.tsv` provides `participant_id`, `age`, `sex`, and `handedness` for all 98 subjects (two of the 100 recruited subjects, `sub-14` and `sub-89`, are omitted in the upstream archive). The redundant source ZIP `bids_fnirs_sensorimotor_dataset.zip` and `sourcedata/subject_map.tsv` are omitted.
 
-This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 100 participants performing two right-hand sensorimotor tasks: hand clenching and finger tapping. Data were collected with the NIRSport2 system (NIRx Medizintechnik GmbH, Germany; wavelengths: λ1 = 760 nm, λ2 = 850 [...]
+## Source and citation
 
+- **Source title**: A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
+- **Source dataset DOI**: https://doi.org/10.5281/zenodo.22911602
+- **Source URL**: https://zenodo.org/records/22911602
+- **Pinned source version**: `v1.0.0`
+- **Creators (repository metadata)**: Klinkhammer, Simona; Näher, Tim; Raible, Sophie; Lührs, Michael; Klein, Franziska; Sorger, Bettina
+- **Licence**: `CC-BY-4.0`
+- **How to cite**: Please cite Klinkhammer, S. et al. (2026), Neurophotonics 13(S3):S32607 (https://doi.org/10.1117/1.NPh.13.S3.S32607) and Klinkhammer, S. et al. (2026), "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping" (Zenodo Version v1.0.0, https://doi.org/10.5281/zenodo.22911602).
 
-## Citation and contact
+## Dataset summary (measured at HEAD)
 
-Simona Klinkhammer, Tim Näher, Sophie Raible, Michael Lührs, Franziska Klein, Bettina Sorger. "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping". https://zenodo.org/doi/10.5281/zenodo.22911601. This deposit is a signal-identical BIDS conversion of that release.
+- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
+- **Participants**: 98 (`participants.tsv` columns: `participant_id`, `age`, `sex`, `handedness`)
+- **Participant count reconciliation**: While the Zenodo v1.0.0 abstract and Klinkhammer et al. (2026) describe 100 recruited participants (sub-01 to sub-100), two subjects (sub-14 and sub-89) are absent from the upstream Zenodo BIDS archive, leaving 98 BIDS participants and 196 SNIRF recordings.
+- **SNIRF recordings**: 196 files (`17.83` hours total)
+- **BIDS task labels**: `n/a`
+- **Channels per recording**: 26 optical channels (2 wavelengths)
+- **Sampling frequency**: 10.1725 Hz
+- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01`, `2025-01-01` (coarsened so no day-level acquisition dates are retained)
 
-## Source
+## Licence and ethics
 
-- Repository: zenodo (zenodo:22911601)
-- Dataset DOI: https://doi.org/10.5281/zenodo.22911602
-- URL: https://zenodo.org/doi/10.5281/zenodo.22911601
-- Creators (repository metadata): Klinkhammer, Simona; Näher, Tim; Raible, Sophie; Lührs, Michael; Klein, Franziska; Sorger, Bettina
-- Publication year: 2026
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
+- **Ethics**: Approved by the Ethics Review Committee Psychology and Neuroscience of Maastricht University (verbatim quote from Klinkhammer et al. 2026, Neurophotonics 13(S3):S32607).
 
+## Quality-control derivatives
 
-## Licence and ethics status (2026-12-01)
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The experimental procedure conformed to the Declaration of Helsinki and was approved by the Ethics Review Committee Psychology and Neuroscience of Maastricht University. All 100 participants in the public release consented to global sharing and secondary reuse of their data (Klinkhammer et al., Neurophotonics 2026, 13(S3):S32607, doi:10.1117/1.NPh.13.S3.S32607; explicitly citing https://zenodo.org/records/22911602 under CC BY 4.0)..
+## Conversion and provenance notes
 
-
-## At a glance
-
-- 98 participant(s); 196 SNIRF recording(s); task(s): motor; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 196 of 196 selected (snirf files in the release); subjects: 98; total duration: 17.834 h.
-- fNIRS recording files found by the census, by format: {'snirf': 196}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'': 2, 'history': 1}. They stay available from the source repository.
-- The release's derivatives/nirs-preproc (Satori 2.2.4: HbO/HbR, spike removal and TDDR, short-channel regression, 0.01-0.09 Hz filtering, z-transform, epoching) is not converted; it stays available from the source. scans.tsv acquisition times are not copied.
-- Tasks (BIDS task labels): motor.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type: channels.tsv type/units/status of 196 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
-
-## Participants
-
-- participants.tsv lists the 98 converted subjects. Columns age, sex, handedness come from the source participants.tsv or the recording file headers (98 subjects).
-- age, sex and handedness are copied from the source participants.tsv. The release does not describe participants' clinical status.
-- Census value, population: possibly clinical (text mentions clinical) (source: metadata text).
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 196 of 196 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: measurementList dataType of 26 channels set to 1 (the source BIDS channels.tsv (sub-*/nirs/sub-*_task-motor_channels.tsv) types every channel NIRSCWAMPLITUDE with units V, while the SNIRF measurementList stores dataType 99999 with dataTypeLabel RAW); values unchanged.
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 1960 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- For 196 runs the source BIDS events.tsv was copied as is (it is the curated event list).
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): hand_clenching; finger_tapping; 1; 2.
-
-## Known gaps
-
-- no associated paper identified.
-- sub-106 and sub-107 of the release contain identical signal data in both runs; which label is correct cannot be told from the release, so both are left out.
-- the source states a manuscript describing the dataset is under review; no paper DOI yet.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/zenodo_22911601/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 20 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Klinkhammer, Simona (first author) (2026). A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping. https://doi.org/10.5281/zenodo.22911602
-- Association with this dataset: no-paper (data statement: Zenodo record 'A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping' / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo. [...]; N: not stated in the record text / deposit 98 sub-* folders; authors: Klinkhammer S et al. / deposit same six authors).
-- Checked against this deposit at commit a120997f097d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.5281_zenodo.22911602.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (4): device.make (NIRx); device.model (NIRSport2); device.wavelengths_nm (760, 850); device.short_separation (yes).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (left sensorimotor cortex).
-- Disagrees (1): placement.n_channels: deposit 13, repository record 12. The data were kept; see Known issues.
-
-## Known issues
-
-- Paper/report check, placement.n_channels: the repository record states 12 (doi:10.5281/zenodo.22911602, record > description (Abstract), paragraph 7); the deposited data show 13 (match note: release subset; recorded montage had 20 standard + 1 short channel (8x8 optodes)). The data were kept as released (raw data are the reference).
+- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
+- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.

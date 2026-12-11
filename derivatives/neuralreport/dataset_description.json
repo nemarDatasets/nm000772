@@ -1,0 +1,12 @@
+{
+  "Name": "NeuralReport QC derivatives for A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
+}
