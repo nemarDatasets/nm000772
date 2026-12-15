@@ -1,3 +1,6 @@
+1.0.17 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.16 2026-12-11
   - Name set to "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping" with matching README heading and .nemar/metadata.json title.
   - Pinned exact versioned SourceDatasets DOI (10.5281/zenodo.22911602, Version v1.0.0) and creator metadata.

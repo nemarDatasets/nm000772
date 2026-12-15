@@ -5,9 +5,9 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Klinkhammer, Simona",
-    "Näher, Tim",
+    "N\u00e4her, Tim",
     "Raible, Sophie",
-    "Lührs, Michael",
+    "L\u00fchrs, Michael",
     "Klein, Franziska",
     "Sorger, Bettina"
   ],
@@ -35,7 +35,7 @@
   "Funding": [
     "The Netherlands Organization for Scientific Research (NWO), VI.Vidi.191.210"
   ],
-  "Version": "1.0.16",
+  "Version": "1.0.17",
   "EthicsApprovals": [
     "The experimental procedure conformed to the Declaration of Helsinki and was approved by the Ethics Review Committee Psychology and Neuroscience of Maastricht University."
   ]
