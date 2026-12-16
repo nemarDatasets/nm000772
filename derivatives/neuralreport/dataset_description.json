@@ -1,5 +1,5 @@
 {
-  "Name": "NeuralReport QC derivatives for A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
+  "Name": "NeuralReport Quality Control & Feasibility Report",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [

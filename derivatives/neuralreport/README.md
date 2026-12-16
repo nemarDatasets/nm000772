@@ -1,4 +1,4 @@
-# NeuralReport Quality Control — A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
+# NeuralReport Quality Control & Feasibility Report
 
 Automated signal quality and feasibility summary for `A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping`.
 

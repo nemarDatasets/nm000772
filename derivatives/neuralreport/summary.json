@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T06:23:14+00:00",
-  "dataset_id": "nm000772_nrtest",
+  "generated_at": "2026-12-16T03:16:59+00:00",
+  "dataset_id": "nm000772",
   "dataset_title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261211T062309Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261216T031653Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "cfc7fe9eeedab367",
+      "cache_root": "6961e3b84ea88c84",
       "complete": true
     },
-    "generated_at": "2026-12-11T06:23:09+00:00",
-    "invocation_id": "92bd8f53c4384f688f1e850874489713",
+    "generated_at": "2026-12-16T03:16:53+00:00",
+    "invocation_id": "d5f854afd569483e97fcd65b6a0e47ca",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00027689337730407715,
-        "overview": 0.0008393228054046631,
-        "data_volume": 0.0019351541996002197,
-        "study_overview": 0.2637019157409668,
-        "sensor3d": 0.0001792609691619873,
-        "events": 0.010144084692001343,
-        "evoked": 4.753470420837402e-06,
-        "decoding": 1.773238182067871e-06,
-        "drop_grid": 2.6226043701171875e-06,
-        "encoding": 2.4139881134033203e-06,
-        "connectivity": 2.1457672119140625e-06,
-        "config": 0.005499199032783508,
-        "runtime": 0.00014354288578033447
+        "verdict": 0.00013670511543750763,
+        "overview": 0.00040903128683567047,
+        "data_volume": 0.000783972442150116,
+        "study_overview": 0.2565939426422119,
+        "sensor3d": 0.0001298859715461731,
+        "events": 0.008470393717288971,
+        "evoked": 4.591420292854309e-06,
+        "decoding": 2.041459083557129e-06,
+        "drop_grid": 2.8405338525772095e-06,
+        "encoding": 2.346932888031006e-06,
+        "connectivity": 1.126900315284729e-06,
+        "config": 0.0044797081500291824,
+        "runtime": 0.00011636503040790558
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-11T06:23:09+00:00",
+      "recorded_at": "2026-12-16T03:16:53+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 0.9050793498754501,
-      "accounted_s": 0.7884596884250641,
-      "overhead_s": 0.11661966145038605,
+      "total_s": 0.7789100892841816,
+      "accounted_s": 0.6731674522161484,
+      "overhead_s": 0.10574263706803322,
       "phases": {
-        "events loading (Study.run)": 0.3956078141927719,
-        "events url map": 0.0501578152179718,
-        "figures build": 0.0018755942583084106,
-        "verdict": 0.0002701282501220703,
-        "report + figures": 0.3405483365058899
+        "events loading (Study.run)": 0.33140640892088413,
+        "events url map": 0.045627912506461143,
+        "figures build": 0.0016811881214380264,
+        "verdict": 0.00021859630942344666,
+        "report + figures": 0.2942333463579416
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261211T062309Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261216T031653Z_validation.single.html"
   },
   "failures": []
 }
