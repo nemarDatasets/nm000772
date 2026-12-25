@@ -1,9 +1,0 @@
-# Source provenance
-
-- Source title: A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
-- Source DOI: https://doi.org/10.5281/zenodo.22911602 (Version `v1.0.0`)
-- Source URL: https://zenodo.org/records/22911602
-- Creators (repository metadata): Klinkhammer, Simona; Näher, Tim; Raible, Sophie; Lührs, Michael; Klein, Franziska; Sorger, Bettina
-- Licence: CC-BY-4.0
-
-Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

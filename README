@@ -1,5 +1,7 @@
 # A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview and scope of this NEMAR deposit
 
 This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping" (`10.5281/zenodo.22911602`, Version `v1.0.0`, https://zenodo.org/records/22911602). This BIDS-NIRS deposit contains all 98 participants and all 196 raw continuous-wave fNIRS SNIRF recordings (`task-motor`, two runs per subject, 26 channels: 13 source-detector pairs across 760/850 nm wavelengths recorded on NIRx NIRSport2 at 10.1725 Hz) from Zenodo `10.5281/zenodo.22911602` (`v1.0.0`), with all SNIRF `MeasurementDate` headers coarsened to `2024-01-01` or `2025-01-01`. `participants.tsv` provides `participant_id`, `age`, `sex`, and `handedness` for all 98 subjects (two of the 100 recruited subjects, `sub-14` and `sub-89`, are omitted in the upstream archive). The redundant source ZIP `bids_fnirs_sensorimotor_dataset.zip` and `sourcedata/subject_map.tsv` are omitted.

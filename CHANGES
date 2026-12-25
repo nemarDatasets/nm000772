@@ -1,4 +1,5 @@
 1.0.18 2026-12-15
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Verified BIDS metadata and updated CHANGES date for publication.
 
 1.0.17 2026-12-15
