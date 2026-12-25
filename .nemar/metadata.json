@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "A BIDS-NIRS formatted release of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 98 participants performing a sensorimotor task involving hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 system (26 channels, 760/850 nm) across two runs per subject and are distributed as SNIRF files. The dataset supports benchmarking of advanced fNIRS classification methods.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 13 source-detector pairs (26 channels) at 760 and 850 nm. Each subject completed two runs of a motor task. Recordings were converted to BIDS-NIRS SNIRF without filtering or resampling, and acquisition dates were coarsened.",
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of 98 participants performing a sensorimotor task involving hand clenching and finger tapping. It comprises 196 continuous-wave SNIRF recordings (two runs per subject, 26 channels at 760/850 nm) acquired with a NIRx NIRSport2 system. The dataset is intended for benchmarking advanced classification methods for fNIRS.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 13 source-detector pairs (26 channels) at 760 and 850 nm. Each participant completed two runs of a motor task (hand clenching and finger tapping). Data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -131,7 +131,28 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Motor Activity",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009043"
+    },
+    {
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006239"
+    },
+    {
+      "term": "Fingers",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005385"
     },
     {
       "term": "motor task"
@@ -143,19 +164,10 @@
       "term": "finger tapping"
     },
     {
-      "term": "sensorimotor"
-    },
-    {
       "term": "BIDS"
     },
     {
-      "term": "benchmarking"
-    },
-    {
-      "term": "classification"
-    },
-    {
-      "term": "SNIRF"
+      "term": "classification benchmark"
     }
   ],
   "related_identifiers": [
@@ -205,5 +217,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "28131a91887d2547e32d6aefc7043e50b862eb09f4577c1436664054c7b0310c"
+  "source_hash": "2cc0388e0691315841fd4fee28f11b81613beedc5a20f9a1e7870571bfb490ed"
 }
