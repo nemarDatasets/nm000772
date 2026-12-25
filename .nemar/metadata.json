@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "A BIDS-NIRS release of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 98 participants performing a sensorimotor task involving hand clenching and finger tapping. The dataset includes 196 SNIRF recordings (two runs per subject) acquired with a NIRx NIRSport2 system using 26 channels at 760/850 nm. It is intended as a large-scale resource for benchmarking fNIRS classification and analysis methods.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 system using 13 source-detector pairs (26 channels) at 760 and 850 nm wavelengths, sampled at 10.1725 Hz. Each participant completed two runs of a motor task (BIDS task label: motor) involving hand clenching and finger tapping. Data were converted to BIDS-NIRS SNIRF without filtering or resampling, and measurement dates were coarsened.",
+  "description": "A BIDS-NIRS formatted release of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 98 participants performing a sensorimotor task involving hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 system (26 channels, 760/850 nm) across two runs per subject and are distributed as SNIRF files. The dataset supports benchmarking of advanced fNIRS classification methods.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 13 source-detector pairs (26 channels) at 760 and 850 nm. Each subject completed two runs of a motor task. Recordings were converted to BIDS-NIRS SNIRF without filtering or resampling, and acquisition dates were coarsened.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -131,8 +131,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "motor task"
     },
     {
       "term": "hand clenching"
@@ -144,19 +146,16 @@
       "term": "sensorimotor"
     },
     {
-      "term": "motor task"
-    },
-    {
       "term": "BIDS"
     },
     {
+      "term": "benchmarking"
+    },
+    {
+      "term": "classification"
+    },
+    {
       "term": "SNIRF"
-    },
-    {
-      "term": "classification benchmarking"
-    },
-    {
-      "term": "continuous-wave fNIRS"
     }
   ],
   "related_identifiers": [
@@ -206,5 +205,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bba585a784b8114137a803fbb053c0d2540d4c26a2d1b0810855bc73d0667a39"
+  "source_hash": "28131a91887d2547e32d6aefc7043e50b862eb09f4577c1436664054c7b0310c"
 }
