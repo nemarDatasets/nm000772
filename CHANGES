@@ -1,3 +1,6 @@
+1.0.20	2026-12-25
+	- Correct the source cohort and explain why four raw recordings were excluded. Document the released montage, tasks and ethics approval. Standardize the licence text and remove scheduler references from the QC documentation.
+
 1.0.19 2026-12-25
 	- README: task label corrected from n/a to motor.
 	- code/: replaced local file-system paths and personal email addresses with placeholders. Earlier commits are unchanged. No data file changed.
