@@ -1,3 +1,7 @@
+1.0.19 2026-12-25
+	- README: task label corrected from n/a to motor.
+	- code/: replaced local file-system paths and personal email addresses with placeholders. Earlier commits are unchanged. No data file changed.
+
 1.0.18 2026-12-15
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Verified BIDS metadata and updated CHANGES date for publication.

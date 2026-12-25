@@ -1,7 +1,7 @@
 {
  "cid": "zenodo:22911601",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/22911601",
+ "target_dir": "$WORKDIR/fnirs500-20261103/data/zenodo/22911601",
  "time": "2026-11-04T13:54:52Z",
  "recordings": [
   {

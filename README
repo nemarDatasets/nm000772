@@ -22,7 +22,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Participants**: 98 (`participants.tsv` columns: `participant_id`, `age`, `sex`, `handedness`)
 - **Participant count reconciliation**: While the Zenodo v1.0.0 abstract and Klinkhammer et al. (2026) describe 100 recruited participants (sub-01 to sub-100), two subjects (sub-14 and sub-89) are absent from the upstream Zenodo BIDS archive, leaving 98 BIDS participants and 196 SNIRF recordings.
 - **SNIRF recordings**: 196 files (`17.83` hours total)
-- **BIDS task labels**: `n/a`
+- **BIDS task labels**: `motor` (hand clenching and finger tapping)
 - **Channels per recording**: 26 optical channels (2 wavelengths)
 - **Sampling frequency**: 10.1725 Hz
 - **Header acquisition dates (`MeasurementDate`)**: `2024-01-01`, `2025-01-01` (coarsened so no day-level acquisition dates are retained)
