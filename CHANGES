@@ -1,3 +1,6 @@
+1.0.24	2026-12-26
+	- Explain why summing the four channel counts gives 34 for 32 distinct signals per run.
+
 1.0.23	2026-12-26
 	- Document the CC BY 4.0 licence on Zenodo (10.5281/zenodo.22911602) and the attribution in the source archive. Define both motor task codes in the README and event dictionary. Clarify the short-channel count. Format earlier release dates using tabs and supply missing dates from Git history.
 
