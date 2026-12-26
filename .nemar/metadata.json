@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "A BIDS-NIRS formatted dataset of 196 raw continuous-wave fNIRS recordings from 98 participants performing right-hand clenching and finger tapping. Two participants (4 recordings) from the 100-participant source archive were excluded because their signal arrays duplicated each other. Data were acquired with a NIRx NIRSport2 using a five-source, five-detector montage that yields 26 optical channels per run, including a short-separation pair. The dataset is intended for benchmarking sensorimotor classification methods and includes optode montage information and a quality summary as derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at approximately 10.173 Hz using five sources and five detectors. Twelve standard-distance pairs and one short-separation pair measured at 760 and 850 nm, giving 26 channels. Each participant completed two runs of a motor task with five blocks each of hand clenching and finger tapping with the right hand.",
+  "description": "A BIDS-NIRS formatted release of continuous-wave fNIRS recordings from 98 participants performing right-hand clenching and finger tapping in two runs each. Data were acquired with a NIRx NIRSport2 using a five-source, five-detector montage with one short-separation pair, giving 26 optical channels at 760 and 850 nm. The release includes optode montage information and a signal quality summary, and supports benchmarking of fNIRS classification methods for sensorimotor tasks.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 at about 10.17 Hz using five sources and five detectors (twelve standard-distance pairs and one short-separation pair) at 760 and 850 nm. Auxiliary accelerometer and gyroscope signals were also stored. The motor task alternated hand clenching and finger tapping, with five blocks per condition in each run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,26 +71,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "motor task"
     },
     {
-      "term": "motor cortex"
+      "term": "finger tapping"
     },
     {
       "term": "hand clenching"
     },
     {
-      "term": "finger tapping"
-    },
-    {
       "term": "sensorimotor cortex"
     },
     {
-      "term": "classification benchmarking"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -140,5 +136,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ca3ba3122858be85ec7416352c98bd2f4df079f122d4eeef7537e7368897a3c8"
+  "source_hash": "37df386aa549f6959fad3bddef6a9f5b73e349194d7bd65da7ffd54b4aa62e20"
 }
