@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Unique participant identifier, matching the sub-<label> folder name"
   },
   "age": {
     "Description": "Age of the participant",

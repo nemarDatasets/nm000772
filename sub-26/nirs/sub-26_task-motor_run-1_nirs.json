@@ -16,7 +16,7 @@
   "DetectorType": "SiPD",
   "ShortChannelCount": 2,
   "NIRSPlacementScheme": "10-5",
-  "SoftwareVersions": "Aurora version(s) can be found in individual scan.tsv files",
+  "SoftwareVersions": "Aurora 2023.9.3-1",
   "InstitutionName": "Maastricht University",
   "InstitutionalDepartmentName": "Department of Cognitive Neuroscience at the Faculty of Psychology and Neuroscience"
 }

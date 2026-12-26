@@ -8,6 +8,17 @@ The Zenodo v1.0.0 archive contains 200 raw SNIRF files for 100 participants. The
 
 Each included participant has two runs. The source ZIP and the upstream Satori-preprocessed recordings are excluded. The local derivatives contain optode montage information and a NeuralReport quality summary. The conversion scripts and QC records are under `code/`.
 
+In the SNIRF headers, `MeasurementDate` was coarsened to 1 January of the recording year. The time of day in `MeasurementTime` was kept.
+
+## File layout
+
+- `sub-<label>/nirs/`: per run `*_task-motor_run-<1|2>_nirs.snirf`, `*_nirs.json`, `*_channels.tsv` and `*_events.tsv`; per participant `*_optodes.tsv` and `*_coordsystem.json`.
+- `participants.tsv` and `participants.json`: age, sex and handedness.
+- `task-motor_events.json`: event column descriptions.
+- `derivatives/fnirs-montage/`: optode positions in fsaverage space.
+- `derivatives/neuralreport/`: signal quality summary.
+- `code/`: conversion, processing and quality-control scripts.
+
 ## Source
 
 - **Source title**: A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
@@ -20,7 +31,7 @@ Each included participant has two runs. The source ZIP and the upstream Satori-p
 
 ## Acquisition and task
 
-The NIRx NIRSport2 acquired data at approximately 10.173 Hz (10.1725 Hz in the deposited sidecars). The released montage uses five sources and five detectors. Twelve standard-distance pairs and one short-separation pair measured at 760 and 850 nm give 26 optical channels per run. Durations in the 196 recording sidecars sum to 17.83 hours.
+The NIRx NIRSport2 acquired data at approximately 10.173 Hz (10.17 Hz rounded; 10.1725 Hz in the deposited sidecars). The released montage uses five sources and five detectors. Twelve standard-distance pairs and one short-separation pair measured at 760 and 850 nm give 26 optical channels per run. Each SNIRF file also stores six auxiliary motion signals, three accelerometer and three gyroscope axes, so a file holds 32 signals. The motion signals are not listed in `channels.tsv`. Adding every sidecar count field gives 34, because `ShortChannelCount` (2) counts two channels already included in the 26. Durations in the 196 recording sidecars sum to 17.83 hours.
 
 The `motor` task comprises two conditions in each run. The event label `hand_clenching` denotes rhythmic fist closure and release. The label `finger_tapping` denotes sequential thumb-to-finger tapping. Each run contains five blocks per condition.
 

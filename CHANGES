@@ -1,3 +1,10 @@
+1.0.21	2026-12-26
+	- README: add a file layout section, the six auxiliary motion signals, the rounded sampling rate and the SNIRF header date handling.
+	- *_coordsystem.json: the description now agrees with the declared MNI152NLin2009aSym system.
+	- *_nirs.json: SoftwareVersions gives the Aurora version stated in the paper, in place of a pointer to a file not in this dataset.
+	- participants.json: correct the participant_id description.
+	- code/: remove the internal literature-match records (code/paper_match/) and code/conversion/inputs/census_measure.json, and replace working-directory paths. No recording changed.
+
 1.0.20	2026-12-25
 	- Correct the source cohort and explain why four raw recordings were excluded. Document the released montage, tasks and ethics approval. Standardize the licence text and remove scheduler references from the QC documentation.
 
@@ -28,8 +35,8 @@
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included). Removed in a later version.
+  - sourcedata/README: heading no longer calls this copy private. Removed in a later version.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
@@ -70,15 +77,15 @@
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5281/zenodo.22911602).
 
 1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit a120997f097d; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.5281_zenodo.22911602.txt, LICENSE.txt (CC-BY).
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/, removed in 1.0.21 (match.json: the facts-lane match made against commit a120997f097d; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.5281_zenodo.22911602.txt, LICENSE.txt (CC-BY). Removed in a later version.
   - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
 
 1.0.2
-  - sourcedata/zenodo_22911601/ unchanged (1 files).
+  - sourcedata/zenodo_22911601/ unchanged (1 files). Removed in a later version.
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
   - Updated dataset title metadata in prior revision.
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata). Removed in a later version.
 
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 1,070,074,093 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).

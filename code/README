@@ -1,3 +1,5 @@
 # Conversion and processing scripts
 
 This directory holds the reproducible BIDS-NIRS conversion scripts, configuration metadata, and quality-verification summaries used to prepare this deposit from the cited upstream release.
+
+Download the source release from https://zenodo.org/records/22911602 before running conversion/run.sh. The per-file inventory census_measure.json that the converter reads is not included.
