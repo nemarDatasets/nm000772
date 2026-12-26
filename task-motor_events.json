@@ -4,13 +4,21 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration of the movement block.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Right-hand movement performed during the block.",
+    "Levels": {
+      "hand_clenching": "Rhythmic fist closure and release.",
+      "finger_tapping": "Sequential tapping of the thumb against the index, middle, ring and little fingers."
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Numeric condition code in the event tables.",
+    "Levels": {
+      "1": "Hand clenching",
+      "2": "Finger tapping"
+    }
   }
 }
