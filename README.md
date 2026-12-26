@@ -8,7 +8,7 @@ The Zenodo v1.0.0 archive contains 200 raw SNIRF files for 100 participants. The
 
 Each included participant has two runs. The source ZIP and the upstream Satori-preprocessed recordings are excluded. The local derivatives contain optode montage information and a NeuralReport quality summary. The conversion scripts and QC records are under `code/`.
 
-In the SNIRF headers, `MeasurementDate` was coarsened to 1 January of the recording year. The time of day in `MeasurementTime` was kept.
+For privacy, the SNIRF headers hold placeholders: `MeasurementDate` is 1985-01-01 and `MeasurementTime` is 00:00:00 in every file. They are not acquisition dates or times.
 
 ## File layout
 

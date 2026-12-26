@@ -1,3 +1,8 @@
+1.0.22	2026-12-26
+	- SNIRF headers: MeasurementDate and MeasurementTime are now fixed placeholders (1985-01-01, 00:00:00) in all 196 recordings, and the files were rewritten so that no earlier value remains in unused file space. Signals, time vectors, events, probe and auxiliary data are identical.
+	- README: describe the placeholders. Regenerate derivatives/neuralreport/.
+	- code/: remove compute-environment references from comments.
+
 1.0.21	2026-12-26
 	- README: add a file layout section, the six auxiliary motion signals, the rounded sampling rate and the SNIRF header date handling.
 	- *_coordsystem.json: the description now agrees with the declared MNI152NLin2009aSym system.
@@ -88,7 +93,7 @@
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata). Removed in a later version.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (1 files, 1,070,074,093 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (1 files, 1,070,074,093 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README). Removed in a later version.
   - code/ added: converter snapshot 3f86195444, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 20 outlier recordings.
 
