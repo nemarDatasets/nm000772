@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "A BIDS-NIRS formatted release of continuous-wave fNIRS recordings from 98 participants performing right-hand clenching and finger tapping in two runs each. Data were acquired with a NIRx NIRSport2 using a five-source, five-detector montage with one short-separation pair, giving 26 optical channels at 760 and 850 nm. The release includes optode montage information and a signal quality summary, and supports benchmarking of fNIRS classification methods for sensorimotor tasks.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 at about 10.17 Hz using five sources and five detectors (twelve standard-distance pairs and one short-separation pair) at 760 and 850 nm. Auxiliary accelerometer and gyroscope signals were also stored. The motor task alternated hand clenching and finger tapping, with five blocks per condition in each run.",
+  "description": "A BIDS-NIRS formatted release of continuous-wave fNIRS recordings from 98 participants performing right-hand clenching and finger tapping. It contains 196 raw SNIRF recordings (two runs per participant) acquired with a NIRx NIRSport2 over sensorimotor areas. It includes optode montage derivatives and a signal quality summary, and is intended for benchmarking classification methods.",
+  "methods_description": "Data were acquired with a NIRx NIRSport2 at about 10.17 Hz using five sources and five detectors. Twelve standard-distance pairs and one short-separation pair at 760 and 850 nm gave 26 optical channels, plus accelerometer and gyroscope signals. Each run contained five blocks each of hand clenching and finger tapping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -123,7 +123,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.85 GB (392 files)"
+    "2.27 GB (588 files)"
   ],
   "formats": [
     ".html",
@@ -136,5 +136,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "37df386aa549f6959fad3bddef6a9f5b73e349194d7bd65da7ffd54b4aa62e20"
+  "source_hash": "3c3a24cafc5c4ceea86e21a694ca96ae8804467cc18ed278b64e17de715d99c6"
 }
