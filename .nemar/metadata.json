@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset with 196 raw recordings from 98 participants performing right-hand clenching and finger tapping. Data were acquired with a NIRx NIRSport2 using a five-source, five-detector montage with one short-separation pair, and each participant completed two runs of a block-design motor task. The release includes optode montage information and a signal quality summary as derivatives.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 at about 10.17 Hz using five sources and five detectors (twelve standard-distance pairs and one short-separation pair at 760 and 850 nm), giving 26 optical channels per run. Six auxiliary motion signals (accelerometer and gyroscope) were also stored. Each run contained five 10-second blocks each of hand clenching and finger tapping.",
+  "description": "A BIDS-NIRS formatted subset of a continuous-wave fNIRS dataset with 196 raw recordings from 98 participants performing right-hand clenching and finger tapping. Each participant completed two runs of a block-design motor task with five 10-second blocks per condition. The data were recorded with a NIRx NIRSport2 and include auxiliary accelerometer and gyroscope signals, optode montage information, and a signal quality summary.",
+  "methods_description": "Data were acquired with a NIRx NIRSport2 at about 10.17 Hz using five sources and five detectors. Twelve standard-distance pairs and one short-separation pair were measured at 760 and 850 nm, giving 26 optical channels per run. Each file also stores three accelerometer and three gyroscope signals. Each run contained five 10-second blocks of hand clenching and five of finger tapping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,7 +71,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "motor task"
@@ -83,10 +83,10 @@
       "term": "hand clenching"
     },
     {
-      "term": "sensorimotor cortex"
+      "term": "BIDS-NIRS"
     },
     {
-      "term": "BIDS"
+      "term": "classification benchmarking"
     }
   ],
   "related_identifiers": [
@@ -123,7 +123,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.42 GB (198 files)"
+    "438 MB (197 files)"
   ],
   "formats": [
     ".html",
@@ -136,5 +136,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c402e35f3eebc0a521e5316bf817396749677e80680b22af5fce4a088908bd98"
+  "source_hash": "6cb8b193e6605e2ce7f5680b043a0b548e884da2731079137e4ea1a4a1b46817"
 }
