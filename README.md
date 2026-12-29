@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000772-blue)](https://doi.org/10.82901/nemar.nm000772)
+
 # A BIDS-Formatted fNIRS Dataset of Hand Clenching and Finger Tapping
 
 This BIDS-NIRS subset contains 196 raw continuous-wave fNIRS recordings from 98 participants performing right-hand clenching and finger tapping.
